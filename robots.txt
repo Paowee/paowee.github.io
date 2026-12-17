@@ -1,0 +1,6 @@
+# I have modified this robots.txt file to make all AI-scrapers to respect the pages NOT to scrape.
+
+User-agent: *
+
+Disallow: /pao2.html
+Disallow: /.well-known
