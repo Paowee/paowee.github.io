@@ -8,18 +8,40 @@
   <link rel="stylesheet" href="style.css">
   <link rel="icon" type="image/x-icon" href="/otohime.ico">
   <style>
-    .github-source {
-      position: fixed;
-      bottom: 30px;
-      right: 24px;
+    body {
+      box-sizing: border-box;
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .site-footer {
+      margin-top: auto;
+      padding-top: 40px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+    }
+
+    .site-footer .footer {
       margin: 0;
     }
-    @media (max-width: 580px), (max-height: 650px) {
-      .github-source {
-        position: static;
-        text-align: right;
-        margin-top: 20px;
-        margin-bottom: 0;
+
+    .footer-copy .footer + .footer {
+      margin-top: 10px;
+    }
+
+    .github-source {
+      margin-left: auto !important;
+      white-space: nowrap;
+    }
+
+    @media (max-width: 580px) {
+      .site-footer {
+        order: 2;
       }
     }
   </style>
@@ -36,6 +58,7 @@
         alt="robcdee" width="36" height="36"></a>
   </div>
 
+  <main>
   <h1>Welcome to Paowee's website.</h1>
   <p>I'm a Performai INTL, osu!, Prj. DIVA (PC), Prj. Sekai (JP & EN), & BMS/Bemani player.</p>
 
@@ -82,14 +105,20 @@
     </tbody>
   </table>
 
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-copy">
   <p class="footer">Inspired by <a href="http://leafbms.web.fc2.com/">LeaF's</a> site design. I like sites that are just
     very rudimentary & basic.</p>
   <p class="footer">Proud member of the Vedraiders (legacy) group, since 2022.
   <br> rob's Cyclethon I to IV supporter (2022-2025). </br>
   Last updated September 29th of 2026, EDT.</p>
+    </div>
   <p class="footer github-source">
     <a href="https://github.com/Paowee/paowee.github.io" target="_blank" rel="noopener noreferrer" style="font-weight: normal;">GitHub Source</a>
   </p>
+  </footer>
 </body>
 
 </html>
